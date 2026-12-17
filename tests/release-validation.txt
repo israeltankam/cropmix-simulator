@@ -1,0 +1,9 @@
+Public release validation
+- Numerical regression: 183 full browser-runtime simulations, all checks passed.
+- Native-reference comparisons included regular grids, non-square rectangles, irregular masks, painted layouts, monocultures, odd field sizes, roguing and disease-free cases.
+- Negative runtime tests rejected a missing geometry callback and obsolete WASM at startup.
+- Static checks verified runtime asset hashes, pinned Cropmix wheel and all 30 balanced canonical designs.
+- HTTP subpath check served all 69 non-hidden public static files byte-for-byte; no missing runtime assets.
+- Generated opening simulation reproduced byte-for-byte on the public build.
+- Archive results and private research comparison CSV files are excluded.
+- GitHub authentication and deployment are performed on the user's own Windows machine.

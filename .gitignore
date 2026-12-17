@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.zig-cache/
+.venv/
+node_modules/
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
