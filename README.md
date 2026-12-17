@@ -2,7 +2,7 @@
 
 Explore how spatial organisation in varietal mixtures affects vector-borne plant epidemics.
 
-**Author:** Dr. Israël Tankam C. (INRAE, Cambridge)  
+**Author:** Dr. Israël Tankam C. (INRAE)  
 **Python package:** [Cropmix 0.2.0](https://pypi.org/project/cropmix/)  
 **Model and documentation:** [Cropmix on GitHub](https://github.com/israeltankam/cropmix)
 
